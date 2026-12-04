@@ -1,0 +1,8 @@
+{
+    "message": "Le champ ville est obligatoire.",
+    "errors": {
+        "city_id": [
+            "Le champ ville est obligatoire."
+        ]
+    }
+}

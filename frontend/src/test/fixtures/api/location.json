@@ -1,0 +1,11 @@
+{
+    "city": {
+        "id": 13,
+        "name": "Meknès",
+        "lat": 33.8935,
+        "lon": -5.5473,
+        "is_preset": true
+    },
+    "soil": null,
+    "fallback": null
+}

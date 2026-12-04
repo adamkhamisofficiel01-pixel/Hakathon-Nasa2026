@@ -1,0 +1,792 @@
+{
+    "city": {
+        "id": 13,
+        "name": "Meknès",
+        "lat": 33.8935,
+        "lon": -5.5473,
+        "is_preset": true
+    },
+    "seasons": [
+        "2026–2027",
+        "2027–2028",
+        "2028–2029"
+    ],
+    "inputs": {
+        "texture": "clay_loam",
+        "ph": 8,
+        "organic_matter": "medium",
+        "soil_source": "farmer",
+        "history": [
+            "soft_wheat",
+            "durum_wheat"
+        ],
+        "irrigated": false,
+        "weights": {
+            "soil": 50,
+            "water": 50,
+            "stability": 50
+        }
+    },
+    "crops": {
+        "durum_wheat": {
+            "name": "Blé dur",
+            "family": "cereal",
+            "family_name": "Céréale",
+            "color": "fam-cereal",
+            "irrigated_only": false,
+            "calendar": "Semis nov.–déc. · récolte juin"
+        },
+        "soft_wheat": {
+            "name": "Blé tendre",
+            "family": "cereal",
+            "family_name": "Céréale",
+            "color": "fam-cereal",
+            "irrigated_only": false,
+            "calendar": "Semis nov.–déc. · récolte juin"
+        },
+        "barley": {
+            "name": "Orge",
+            "family": "cereal",
+            "family_name": "Céréale",
+            "color": "fam-cereal",
+            "irrigated_only": false,
+            "calendar": "Semis nov.–déc. · récolte mai–juin"
+        },
+        "oats": {
+            "name": "Avoine",
+            "family": "cereal",
+            "family_name": "Céréale",
+            "color": "fam-cereal",
+            "irrigated_only": false,
+            "calendar": "Semis oct.–nov. · récolte mai–juin"
+        },
+        "chickpea": {
+            "name": "Pois chiche",
+            "family": "legume",
+            "family_name": "Légumineuse",
+            "color": "fam-legume",
+            "irrigated_only": false,
+            "calendar": "Semis janv.–mars · récolte juin–juil."
+        },
+        "lentil": {
+            "name": "Lentille",
+            "family": "legume",
+            "family_name": "Légumineuse",
+            "color": "fam-legume",
+            "irrigated_only": false,
+            "calendar": "Semis nov.–déc. · récolte mai–juin"
+        },
+        "faba_bean": {
+            "name": "Fève",
+            "family": "legume",
+            "family_name": "Légumineuse",
+            "color": "fam-legume",
+            "irrigated_only": false,
+            "calendar": "Semis oct.–nov. · récolte avr.–juin"
+        },
+        "field_pea": {
+            "name": "Pois",
+            "family": "legume",
+            "family_name": "Légumineuse",
+            "color": "fam-legume",
+            "irrigated_only": false,
+            "calendar": "Semis nov.–déc. · récolte mai"
+        },
+        "vetch_oat": {
+            "name": "Vesce-avoine (fourrage)",
+            "family": "legume",
+            "family_name": "Légumineuse",
+            "color": "fam-legume",
+            "irrigated_only": false,
+            "calendar": "Semis oct.–nov. · récolte mars–avr."
+        },
+        "rapeseed": {
+            "name": "Colza",
+            "family": "brassica",
+            "family_name": "Crucifère",
+            "color": "fam-brassica",
+            "irrigated_only": false,
+            "calendar": "Semis oct.–nov. · récolte mai–juin"
+        },
+        "fallow": {
+            "name": "Jachère",
+            "family": "fallow",
+            "family_name": "Jachère",
+            "color": "fam-fallow",
+            "irrigated_only": false,
+            "calendar": null
+        },
+        "sugar_beet": {
+            "name": "Betterave sucrière",
+            "family": "root",
+            "family_name": "Plante sarclée",
+            "color": "fam-root",
+            "irrigated_only": true,
+            "calendar": "Semis sept.–nov. · récolte mai–juil."
+        },
+        "maize": {
+            "name": "Maïs",
+            "family": "cereal",
+            "family_name": "Céréale",
+            "color": "fam-cereal",
+            "irrigated_only": true,
+            "calendar": "Semis mars–avr. · récolte août–sept."
+        },
+        "alfalfa": {
+            "name": "Luzerne",
+            "family": "legume",
+            "family_name": "Légumineuse",
+            "color": "fam-legume",
+            "irrigated_only": true,
+            "calendar": "Semis oct.–nov. · récolte mars–sept."
+        }
+    },
+    "rotations": [
+        {
+            "rank": 1,
+            "sequence": [
+                "chickpea",
+                "barley",
+                "faba_bean"
+            ],
+            "score": 90,
+            "criteria": {
+                "soil": 89,
+                "water": 99,
+                "resilience": 84,
+                "stability": 81
+            },
+            "scenarios": {
+                "dry": 89,
+                "normal": 89,
+                "hot": 81
+            },
+            "range": [
+                81,
+                89
+            ],
+            "explanation": [
+                "Pois chiche après vos deux saisons de céréales casse le cycle des céréales et enrichit le sol en azote.",
+                "Ici, la pluie de septembre à mai a suffi pour Pois chiche (au moins 300 mm) dans 44 des 45 dernières saisons.",
+                "Les jours de forte chaleur au printemps (≥ 32 °C) ont augmenté : 13 par an ces 10 dernières saisons, contre 8 en 1991–2020. Pour Orge, une variété précoce qui fleurit avant les chaleurs est plus sûre.",
+                "Attention : ces 10 dernières saisons (2017–2026), il a plu environ 8 % de moins qu’en 1991–2020."
+            ],
+            "water": [
+                "Pluie suffisante 44 saisons sur 45",
+                "Pluie suffisante 45 saisons sur 45",
+                "Pluie suffisante 45 saisons sur 45"
+            ],
+            "carryover": [],
+            "confidence": {
+                "level": "medium",
+                "label": "Moyenne",
+                "text": "Certaines valeurs utilisées sont des hypothèses à vérifier (Pois chiche : seuil de chaleur à la floraison, Orge : seuil de chaleur à la floraison, Fève : seuil de chaleur à la floraison, Fève : sensibilité au gel).",
+                "assumptions": [
+                    "crops.chickpea.heat_flowering",
+                    "crops.barley.heat_flowering",
+                    "crops.faba_bean.heat_flowering",
+                    "crops.faba_bean.frost_kill"
+                ]
+            }
+        },
+        {
+            "rank": 2,
+            "sequence": [
+                "faba_bean",
+                "barley",
+                "chickpea"
+            ],
+            "score": 90,
+            "criteria": {
+                "soil": 89,
+                "water": 99,
+                "resilience": 84,
+                "stability": 81
+            },
+            "scenarios": {
+                "dry": 89,
+                "normal": 89,
+                "hot": 81
+            },
+            "range": [
+                81,
+                89
+            ],
+            "explanation": [
+                "Fève après vos deux saisons de céréales casse le cycle des céréales et enrichit le sol en azote.",
+                "Ici, la pluie de septembre à mai a suffi pour Pois chiche (au moins 300 mm) dans 44 des 45 dernières saisons.",
+                "Les jours de forte chaleur au printemps (≥ 32 °C) ont augmenté : 13 par an ces 10 dernières saisons, contre 8 en 1991–2020. Pour Fève, une variété précoce qui fleurit avant les chaleurs est plus sûre.",
+                "Attention : ces 10 dernières saisons (2017–2026), il a plu environ 8 % de moins qu’en 1991–2020."
+            ],
+            "water": [
+                "Pluie suffisante 45 saisons sur 45",
+                "Pluie suffisante 45 saisons sur 45",
+                "Pluie suffisante 44 saisons sur 45"
+            ],
+            "carryover": [],
+            "confidence": {
+                "level": "medium",
+                "label": "Moyenne",
+                "text": "Certaines valeurs utilisées sont des hypothèses à vérifier (Fève : seuil de chaleur à la floraison, Fève : sensibilité au gel, Orge : seuil de chaleur à la floraison, Pois chiche : seuil de chaleur à la floraison).",
+                "assumptions": [
+                    "crops.faba_bean.heat_flowering",
+                    "crops.faba_bean.frost_kill",
+                    "crops.barley.heat_flowering",
+                    "crops.chickpea.heat_flowering"
+                ]
+            }
+        },
+        {
+            "rank": 3,
+            "sequence": [
+                "lentil",
+                "barley",
+                "chickpea"
+            ],
+            "score": 89,
+            "criteria": {
+                "soil": 86,
+                "water": 99,
+                "resilience": 84,
+                "stability": 81
+            },
+            "scenarios": {
+                "dry": 89,
+                "normal": 89,
+                "hot": 81
+            },
+            "range": [
+                81,
+                89
+            ],
+            "explanation": [
+                "Lentille après vos deux saisons de céréales casse le cycle des céréales et enrichit le sol en azote.",
+                "Ici, la pluie de septembre à mai a suffi pour Pois chiche (au moins 300 mm) dans 44 des 45 dernières saisons.",
+                "Les jours de forte chaleur au printemps (≥ 32 °C) ont augmenté : 13 par an ces 10 dernières saisons, contre 8 en 1991–2020. Pour Lentille, une variété précoce qui fleurit avant les chaleurs est plus sûre.",
+                "Attention : ces 10 dernières saisons (2017–2026), il a plu environ 8 % de moins qu’en 1991–2020."
+            ],
+            "water": [
+                "Pluie suffisante 45 saisons sur 45",
+                "Pluie suffisante 45 saisons sur 45",
+                "Pluie suffisante 44 saisons sur 45"
+            ],
+            "carryover": [],
+            "confidence": {
+                "level": "medium",
+                "label": "Moyenne",
+                "text": "Certaines valeurs utilisées sont des hypothèses à vérifier (Lentille : seuil de chaleur à la floraison, Lentille : sensibilité au gel, Orge : seuil de chaleur à la floraison, Pois chiche : seuil de chaleur à la floraison).",
+                "assumptions": [
+                    "crops.lentil.heat_flowering",
+                    "crops.lentil.frost_kill",
+                    "crops.barley.heat_flowering",
+                    "crops.chickpea.heat_flowering"
+                ]
+            }
+        }
+    ],
+    "why_not": {
+        "durum_wheat": {
+            "name": "Blé dur",
+            "text": "Sa meilleure rotation (Pois chiche → Blé dur → Fève) obtient 87/100, classée 53 sur 718. Point faible : mauvaises années."
+        },
+        "soft_wheat": {
+            "name": "Blé tendre",
+            "text": "Sa meilleure rotation (Pois chiche → Blé tendre → Fève) obtient 90/100, classée 3 sur 718. Point faible : mauvaises années."
+        },
+        "oats": {
+            "name": "Avoine",
+            "text": "Sa meilleure rotation (Pois chiche → Avoine → Fève) obtient 90/100, classée 2 sur 718. Point faible : mauvaises années."
+        },
+        "field_pea": {
+            "name": "Pois",
+            "text": "Sa meilleure rotation (Pois chiche → Orge → Pois) obtient 88/100, classée 21 sur 718. Point faible : mauvaises années."
+        },
+        "vetch_oat": {
+            "name": "Vesce-avoine (fourrage)",
+            "text": "Sa meilleure rotation (Pois chiche → Orge → Vesce-avoine (fourrage)) obtient 89/100, classée 8 sur 718. Point faible : mauvaises années."
+        },
+        "rapeseed": {
+            "name": "Colza",
+            "text": "Sa meilleure rotation (Pois chiche → Colza → Fève) obtient 86/100, classée 82 sur 718. Point faible : mauvaises années."
+        },
+        "fallow": {
+            "name": "Jachère",
+            "text": "Sa meilleure rotation (Pois chiche → Jachère → Fève) obtient 89/100, classée 9 sur 718. Point faible : santé du sol."
+        },
+        "sugar_beet": {
+            "name": "Betterave sucrière",
+            "text": "Betterave sucrière a besoin d’irrigation : exclu sur une parcelle en pluvial."
+        },
+        "maize": {
+            "name": "Maïs",
+            "text": "Maïs a besoin d’irrigation : exclu sur une parcelle en pluvial."
+        },
+        "alfalfa": {
+            "name": "Luzerne",
+            "text": "Luzerne a besoin d’irrigation : exclu sur une parcelle en pluvial."
+        }
+    },
+    "rejected": {
+        "count": 2026,
+        "items": [
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "durum_wheat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "soft_wheat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "barley"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "oats"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "chickpea"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "lentil"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "faba_bean"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "field_pea"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "vetch_oat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "rapeseed"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "fallow"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "sugar_beet"
+                ],
+                "r": [
+                    1,
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "maize"
+                ],
+                "r": [
+                    2,
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "durum_wheat",
+                    "alfalfa"
+                ],
+                "r": [
+                    3,
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "durum_wheat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "soft_wheat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "barley"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "oats"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "chickpea"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "lentil"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "faba_bean"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "field_pea"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "vetch_oat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "rapeseed"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "fallow"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "sugar_beet"
+                ],
+                "r": [
+                    1,
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "maize"
+                ],
+                "r": [
+                    2,
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "alfalfa"
+                ],
+                "r": [
+                    3,
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "durum_wheat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "soft_wheat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "barley"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "oats"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "chickpea"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "lentil"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "faba_bean"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "field_pea"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "vetch_oat"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "rapeseed"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "fallow"
+                ],
+                "r": [
+                    0
+                ]
+            },
+            {
+                "s": [
+                    "durum_wheat",
+                    "barley",
+                    "sugar_beet"
+                ],
+                "r": [
+                    1,
+                    0
+                ]
+            }
+        ],
+        "reasons": [
+            "Plus de 2 céréales de suite (en comptant vos dernières cultures).",
+            "Betterave sucrière a besoin d’irrigation : exclu sur une parcelle en pluvial.",
+            "Maïs a besoin d’irrigation : exclu sur une parcelle en pluvial.",
+            "Luzerne a besoin d’irrigation : exclu sur une parcelle en pluvial.",
+            "Pois chiche deux saisons de suite : les maladies du sol s’accumulent.",
+            "Lentille deux saisons de suite : les maladies du sol s’accumulent.",
+            "Fève deux saisons de suite : les maladies du sol s’accumulent.",
+            "Pois deux saisons de suite : les maladies du sol s’accumulent.",
+            "Vesce-avoine (fourrage) deux saisons de suite : les maladies du sol s’accumulent.",
+            "Colza deux saisons de suite : les maladies du sol s’accumulent.",
+            "Plus d’une jachère en 3 saisons.",
+            "Betterave sucrière deux saisons de suite : les maladies du sol s’accumulent."
+        ]
+    },
+    "accepted_count": 718,
+    "climate": {
+        "season_rain": {
+            "title": "Pluie de la saison (sept.–mai)",
+            "recent": "2017–2026 : 515 mm",
+            "baseline": "1991–2020 : 560 mm",
+            "slope": 10.074,
+            "trend": "+10 mm par décennie",
+            "confidence": "none",
+            "confidence_label": "Pas de tendance claire",
+            "recent_value": 514.82,
+            "baseline_value": 560.49
+        },
+        "spring_heat_days": {
+            "title": "Jours ≥ 32 °C au printemps (mars–mai)",
+            "recent": "2017–2026 : 12,9 j",
+            "baseline": "1991–2020 : 7,9 j",
+            "slope": 2.5,
+            "trend": "+2,5 j par décennie",
+            "confidence": "strong",
+            "confidence_label": "Preuve forte",
+            "recent_value": 12.9,
+            "baseline_value": 7.933
+        },
+        "frost_days": {
+            "title": "Jours de gel (déc.–févr.)",
+            "recent": "2017–2026 : 0,1 j",
+            "baseline": "1991–2020 : 0,4 j",
+            "slope": 0,
+            "trend": "0,0 j par décennie",
+            "confidence": "none",
+            "confidence_label": "Pas de tendance claire",
+            "recent_value": 0.1,
+            "baseline_value": 0.433
+        }
+    },
+    "caveat": "Aide à la décision, pas un conseil : TERRA SCOPE ne prédit ni rendement ni prix. Les variétés locales, vos pratiques et l’avis de votre conseiller agricole comptent davantage."
+}

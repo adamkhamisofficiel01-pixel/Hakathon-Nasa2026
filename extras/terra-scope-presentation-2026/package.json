@@ -1,0 +1,21 @@
+{
+  "name": "terra-scope-presentation-2026",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TERRA SCOPE — présentation cinématique, NASA Space Apps Challenge 2026 (8 diapositives, hors ligne).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4321",
+    "build": "vite build",
+    "start": "node serve.mjs",
+    "present": "vite build && node serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.1.0",
+    "@fontsource/jetbrains-mono": "5.1.1",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "vite": "5.4.11"
+  }
+}

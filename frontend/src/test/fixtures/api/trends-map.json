@@ -1,0 +1,489 @@
+{
+    "cities": [
+        {
+            "id": 1,
+            "name": "Agadir",
+            "region": "Souss-Massa",
+            "lat": 30.4278,
+            "lon": -9.5981,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.19,
+                "p_value": 0.0048,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": -2.4,
+                "slope_per_decade": -6,
+                "p_value": 0.5249,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 2,
+            "name": "Béni Mellal",
+            "region": "Béni Mellal-Khénifra",
+            "lat": 32.3373,
+            "lon": -6.3498,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.37,
+                "p_value": 0.0002,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": -2.6,
+                "slope_per_decade": -14,
+                "p_value": 0.5507,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 3,
+            "name": "Casablanca",
+            "region": "Casablanca-Settat",
+            "lat": 33.5731,
+            "lon": -7.5898,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.12,
+                "p_value": 0.0204,
+                "confidence": "evidence"
+            },
+            "precipitation": {
+                "pct_per_decade": 4.4,
+                "slope_per_decade": 20,
+                "p_value": 0.3137,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 4,
+            "name": "El Jadida",
+            "region": "Casablanca-Settat",
+            "lat": 33.2316,
+            "lon": -8.5007,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.07,
+                "p_value": 0.2444,
+                "confidence": "none"
+            },
+            "precipitation": {
+                "pct_per_decade": 1.4,
+                "slope_per_decade": 6,
+                "p_value": 0.7468,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 5,
+            "name": "Errachidia",
+            "region": "Drâa-Tafilalet",
+            "lat": 31.9314,
+            "lon": -4.4244,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.3,
+                "p_value": 0.0004,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 6.3,
+                "slope_per_decade": 18,
+                "p_value": 0.1295,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 6,
+            "name": "Fès",
+            "region": "Fès-Meknès",
+            "lat": 34.0181,
+            "lon": -5.0078,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.28,
+                "p_value": 0.0032,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 1.7,
+                "slope_per_decade": 11,
+                "p_value": 0.6041,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 7,
+            "name": "Guelmim",
+            "region": "Guelmim-Oued Noun",
+            "lat": 28.987,
+            "lon": -10.0574,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.18,
+                "p_value": 0.009,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": -4.4,
+                "slope_per_decade": -9,
+                "p_value": 0.4396,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 9,
+            "name": "Khouribga",
+            "region": "Béni Mellal-Khénifra",
+            "lat": 32.8811,
+            "lon": -6.9063,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.24,
+                "p_value": 0.006,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 3.5,
+                "slope_per_decade": 16,
+                "p_value": 0.3527,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 8,
+            "name": "Kénitra",
+            "region": "Rabat-Salé-Kénitra",
+            "lat": 34.261,
+            "lon": -6.5802,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.14,
+                "p_value": 0.0046,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 3.7,
+                "slope_per_decade": 17,
+                "p_value": 0.4057,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 11,
+            "name": "Larache",
+            "region": "Tanger-Tétouan-Al Hoceïma",
+            "lat": 35.1932,
+            "lon": -6.1557,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.19,
+                "p_value": 0.0004,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 0.3,
+                "slope_per_decade": 2,
+                "p_value": 0.9143,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 10,
+            "name": "Laâyoune",
+            "region": "Laâyoune-Sakia El Hamra",
+            "lat": 27.1253,
+            "lon": -13.1625,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.06,
+                "p_value": 0.2997,
+                "confidence": "none"
+            },
+            "precipitation": {
+                "pct_per_decade": 10.8,
+                "slope_per_decade": 15,
+                "p_value": 0.0429,
+                "confidence": "evidence"
+            }
+        },
+        {
+            "id": 12,
+            "name": "Marrakech",
+            "region": "Marrakech-Safi",
+            "lat": 31.6295,
+            "lon": -7.9811,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.31,
+                "p_value": 0.0004,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 3.1,
+                "slope_per_decade": 9,
+                "p_value": 0.4281,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 13,
+            "name": "Meknès",
+            "region": "Fès-Meknès",
+            "lat": 33.8935,
+            "lon": -5.5473,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.27,
+                "p_value": 0.0014,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 1.2,
+                "slope_per_decade": 7,
+                "p_value": 0.7468,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 14,
+            "name": "Nador",
+            "region": "Oriental",
+            "lat": 35.1681,
+            "lon": -2.9335,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.26,
+                "p_value": 0,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 2.6,
+                "slope_per_decade": 12,
+                "p_value": 0.3044,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 15,
+            "name": "Ouarzazate",
+            "region": "Drâa-Tafilalet",
+            "lat": 30.9189,
+            "lon": -6.8934,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.33,
+                "p_value": 0,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 1.1,
+                "slope_per_decade": 2,
+                "p_value": 0.8068,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 16,
+            "name": "Oujda",
+            "region": "Oriental",
+            "lat": 34.6814,
+            "lon": -1.9086,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.37,
+                "p_value": 0.0003,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": -2.9,
+                "slope_per_decade": -14,
+                "p_value": 0.3734,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 17,
+            "name": "Rabat",
+            "region": "Rabat-Salé-Kénitra",
+            "lat": 34.0209,
+            "lon": -6.8416,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.16,
+                "p_value": 0.0058,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 5.7,
+                "slope_per_decade": 26,
+                "p_value": 0.1932,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 18,
+            "name": "Safi",
+            "region": "Marrakech-Safi",
+            "lat": 32.2994,
+            "lon": -9.2372,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.02,
+                "p_value": 0.7617,
+                "confidence": "none"
+            },
+            "precipitation": {
+                "pct_per_decade": 1,
+                "slope_per_decade": 4,
+                "p_value": 0.8833,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 19,
+            "name": "Tanger",
+            "region": "Tanger-Tétouan-Al Hoceïma",
+            "lat": 35.7595,
+            "lon": -5.834,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.16,
+                "p_value": 0.0001,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 5.4,
+                "slope_per_decade": 32,
+                "p_value": 0.0734,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 20,
+            "name": "Taroudant",
+            "region": "Souss-Massa",
+            "lat": 30.4703,
+            "lon": -8.877,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.33,
+                "p_value": 0.0001,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": -4.3,
+                "slope_per_decade": -11,
+                "p_value": 0.2141,
+                "confidence": "none"
+            }
+        },
+        {
+            "id": 21,
+            "name": "Tétouan",
+            "region": "Tanger-Tétouan-Al Hoceïma",
+            "lat": 35.5785,
+            "lon": -5.3684,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.23,
+                "p_value": 0.0001,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 7.8,
+                "slope_per_decade": 42,
+                "p_value": 0.0113,
+                "confidence": "evidence"
+            }
+        },
+        {
+            "id": 22,
+            "name": "Zagora",
+            "region": "Drâa-Tafilalet",
+            "lat": 30.3324,
+            "lon": -5.8384,
+            "period": {
+                "from": 1981,
+                "to": 2025
+            },
+            "temperature": {
+                "slope_per_decade": 0.28,
+                "p_value": 0.0002,
+                "confidence": "strong"
+            },
+            "precipitation": {
+                "pct_per_decade": 6.4,
+                "slope_per_decade": 5,
+                "p_value": 0.1802,
+                "confidence": "none"
+            }
+        }
+    ],
+    "source": "NASA POWER – T2M, PRECTOTCORR"
+}

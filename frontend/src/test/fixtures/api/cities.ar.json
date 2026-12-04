@@ -1,0 +1,246 @@
+{
+    "cities": [
+        {
+            "id": 1,
+            "name": "أكادير",
+            "name_fr": "Agadir",
+            "name_ar": "أكادير",
+            "region": "Souss-Massa",
+            "lat": 30.4278,
+            "lon": -9.5981,
+            "has_climate": true,
+            "has_soil": true
+        },
+        {
+            "id": 2,
+            "name": "بني ملال",
+            "name_fr": "Béni Mellal",
+            "name_ar": "بني ملال",
+            "region": "Béni Mellal-Khénifra",
+            "lat": 32.3373,
+            "lon": -6.3498,
+            "has_climate": true,
+            "has_soil": true
+        },
+        {
+            "id": 3,
+            "name": "الدار البيضاء",
+            "name_fr": "Casablanca",
+            "name_ar": "الدار البيضاء",
+            "region": "Casablanca-Settat",
+            "lat": 33.5731,
+            "lon": -7.5898,
+            "has_climate": true,
+            "has_soil": true
+        },
+        {
+            "id": 4,
+            "name": "الجديدة",
+            "name_fr": "El Jadida",
+            "name_ar": "الجديدة",
+            "region": "Casablanca-Settat",
+            "lat": 33.2316,
+            "lon": -8.5007,
+            "has_climate": true,
+            "has_soil": true
+        },
+        {
+            "id": 5,
+            "name": "الرشيدية",
+            "name_fr": "Errachidia",
+            "name_ar": "الرشيدية",
+            "region": "Drâa-Tafilalet",
+            "lat": 31.9314,
+            "lon": -4.4244,
+            "has_climate": true,
+            "has_soil": true
+        },
+        {
+            "id": 6,
+            "name": "فاس",
+            "name_fr": "Fès",
+            "name_ar": "فاس",
+            "region": "Fès-Meknès",
+            "lat": 34.0181,
+            "lon": -5.0078,
+            "has_climate": true,
+            "has_soil": true
+        },
+        {
+            "id": 7,
+            "name": "كلميم",
+            "name_fr": "Guelmim",
+            "name_ar": "كلميم",
+            "region": "Guelmim-Oued Noun",
+            "lat": 28.987,
+            "lon": -10.0574,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 9,
+            "name": "خريبكة",
+            "name_fr": "Khouribga",
+            "name_ar": "خريبكة",
+            "region": "Béni Mellal-Khénifra",
+            "lat": 32.8811,
+            "lon": -6.9063,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 8,
+            "name": "القنيطرة",
+            "name_fr": "Kénitra",
+            "name_ar": "القنيطرة",
+            "region": "Rabat-Salé-Kénitra",
+            "lat": 34.261,
+            "lon": -6.5802,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 11,
+            "name": "العرائش",
+            "name_fr": "Larache",
+            "name_ar": "العرائش",
+            "region": "Tanger-Tétouan-Al Hoceïma",
+            "lat": 35.1932,
+            "lon": -6.1557,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 10,
+            "name": "العيون",
+            "name_fr": "Laâyoune",
+            "name_ar": "العيون",
+            "region": "Laâyoune-Sakia El Hamra",
+            "lat": 27.1253,
+            "lon": -13.1625,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 12,
+            "name": "مراكش",
+            "name_fr": "Marrakech",
+            "name_ar": "مراكش",
+            "region": "Marrakech-Safi",
+            "lat": 31.6295,
+            "lon": -7.9811,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 13,
+            "name": "مكناس",
+            "name_fr": "Meknès",
+            "name_ar": "مكناس",
+            "region": "Fès-Meknès",
+            "lat": 33.8935,
+            "lon": -5.5473,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 14,
+            "name": "الناظور",
+            "name_fr": "Nador",
+            "name_ar": "الناظور",
+            "region": "Oriental",
+            "lat": 35.1681,
+            "lon": -2.9335,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 15,
+            "name": "ورزازات",
+            "name_fr": "Ouarzazate",
+            "name_ar": "ورزازات",
+            "region": "Drâa-Tafilalet",
+            "lat": 30.9189,
+            "lon": -6.8934,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 16,
+            "name": "وجدة",
+            "name_fr": "Oujda",
+            "name_ar": "وجدة",
+            "region": "Oriental",
+            "lat": 34.6814,
+            "lon": -1.9086,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 17,
+            "name": "الرباط",
+            "name_fr": "Rabat",
+            "name_ar": "الرباط",
+            "region": "Rabat-Salé-Kénitra",
+            "lat": 34.0209,
+            "lon": -6.8416,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 18,
+            "name": "آسفي",
+            "name_fr": "Safi",
+            "name_ar": "آسفي",
+            "region": "Marrakech-Safi",
+            "lat": 32.2994,
+            "lon": -9.2372,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 19,
+            "name": "طنجة",
+            "name_fr": "Tanger",
+            "name_ar": "طنجة",
+            "region": "Tanger-Tétouan-Al Hoceïma",
+            "lat": 35.7595,
+            "lon": -5.834,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 20,
+            "name": "تارودانت",
+            "name_fr": "Taroudant",
+            "name_ar": "تارودانت",
+            "region": "Souss-Massa",
+            "lat": 30.4703,
+            "lon": -8.877,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 21,
+            "name": "تطوان",
+            "name_fr": "Tétouan",
+            "name_ar": "تطوان",
+            "region": "Tanger-Tétouan-Al Hoceïma",
+            "lat": 35.5785,
+            "lon": -5.3684,
+            "has_climate": true,
+            "has_soil": false
+        },
+        {
+            "id": 22,
+            "name": "زاكورة",
+            "name_fr": "Zagora",
+            "name_ar": "زاكورة",
+            "region": "Drâa-Tafilalet",
+            "lat": 30.3324,
+            "lon": -5.8384,
+            "has_climate": true,
+            "has_soil": false
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "results": [
+        {
+            "dataset": "srtm30m",
+            "elevation": 354,
+            "location": {
+                "lat": 33.943769,
+                "lng": -5.547625
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 355,
+            "location": {
+                "lat": 33.943769,
+                "lng": -5.5473
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 358,
+            "location": {
+                "lat": 33.943769,
+                "lng": -5.546975
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 352,
+            "location": {
+                "lat": 33.9435,
+                "lng": -5.547625
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 355,
+            "location": {
+                "lat": 33.9435,
+                "lng": -5.5473
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 359,
+            "location": {
+                "lat": 33.9435,
+                "lng": -5.546975
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 352,
+            "location": {
+                "lat": 33.943231,
+                "lng": -5.547625
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 356,
+            "location": {
+                "lat": 33.943231,
+                "lng": -5.5473
+            }
+        },
+        {
+            "dataset": "srtm30m",
+            "elevation": 360,
+            "location": {
+                "lat": 33.943231,
+                "lng": -5.546975
+            }
+        }
+    ],
+    "status": "OK"
+}

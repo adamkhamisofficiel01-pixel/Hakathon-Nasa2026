@@ -1,0 +1,14 @@
+{
+  "name": "terra-scope",
+  "private": true,
+  "description": "TERRA SCOPE - Laravel API + React interface in a single folder",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "dev:web": "npm --prefix frontend run dev",
+    "dev:api": "php artisan serve --port=8000",
+    "test:web": "npm --prefix frontend test",
+    "test:api": "php artisan test",
+    "typecheck": "npm --prefix frontend run typecheck"
+  }
+}

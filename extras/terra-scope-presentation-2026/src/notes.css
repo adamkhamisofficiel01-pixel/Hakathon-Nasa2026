@@ -1,0 +1,97 @@
+:root {
+  --forest: #052d20;
+  --gold: #d6b05a;
+  --ivory: #f6f4ea;
+  --leaf: #91c94c;
+}
+* {
+  box-sizing: border-box;
+}
+body.notes-view {
+  margin: 0;
+  min-height: 100vh;
+  background: #061410;
+  color: var(--ivory);
+  font-family: "Manrope Variable", system-ui, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 28px;
+  border-bottom: 1px solid rgba(246, 244, 234, 0.12);
+  font-size: 18px;
+}
+header b {
+  color: var(--gold);
+}
+#n-title {
+  font-weight: 600;
+}
+#n-reset,
+.n-nav button {
+  margin-left: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 244, 234, 0.25);
+  background: transparent;
+  color: var(--ivory);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 28px;
+  padding: 28px;
+}
+#n-notes {
+  font-size: 24px;
+  line-height: 1.5;
+}
+#n-notes p + p {
+  margin-top: 18px;
+}
+#n-notes b {
+  color: var(--leaf);
+}
+#n-notes .warn {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(214, 176, 90, 0.5);
+  color: #f1dca9;
+  font-size: 19px;
+}
+aside {
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(246, 244, 234, 0.05);
+  align-self: start;
+}
+.n-next-label {
+  margin: 0;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+#n-next {
+  margin: 8px 0 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+.n-nav {
+  display: flex;
+  gap: 6px;
+}
+.n-nav button {
+  margin: 0;
+  flex: 1;
+}
+.n-help {
+  margin-top: 18px;
+  font-size: 13px;
+  color: rgba(246, 244, 234, 0.55);
+}

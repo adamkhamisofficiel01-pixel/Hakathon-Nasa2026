@@ -1,0 +1,1088 @@
+{
+    "location": {
+        "id": 13,
+        "name": "Meknès",
+        "lat": 33.8935,
+        "lon": -5.5473,
+        "is_preset": true,
+        "nearest_preset": null,
+        "distance_km": null
+    },
+    "query": {
+        "city_id": 13,
+        "ha": 5,
+        "irrigated": 0
+    },
+    "report": {
+        "mode": "rainfed",
+        "hectares": 5,
+        "summary": {
+            "class": "S3",
+            "crop": "durum_wheat",
+            "limiting": "slope",
+            "factors": {
+                "texture": "S1",
+                "ph": "S1",
+                "organic_carbon": "S1",
+                "rain": "S2",
+                "drought": "S2",
+                "slope": "S3",
+                "spring_heat": "S2",
+                "frost": "S1"
+            },
+            "best_class": "S3",
+            "by_class": {
+                "S3": [
+                    "durum_wheat",
+                    "soft_wheat",
+                    "barley",
+                    "oats",
+                    "chickpea",
+                    "lentil",
+                    "faba_bean",
+                    "field_pea",
+                    "vetch_oat",
+                    "rapeseed"
+                ],
+                "N": [
+                    "sugar_beet",
+                    "maize",
+                    "alfalfa"
+                ]
+            },
+            "opportunities": [
+                {
+                    "code": "organic_matter"
+                },
+                {
+                    "code": "low_frost"
+                }
+            ],
+            "confidence": {
+                "level": "medium",
+                "reasons": [
+                    {
+                        "code": "soil_model"
+                    },
+                    {
+                        "code": "assumptions",
+                        "n": 37
+                    },
+                    {
+                        "code": "missing",
+                        "sources": [
+                            "fire"
+                        ]
+                    }
+                ]
+            }
+        },
+        "soil": {
+            "texture": "silty_clay_loam",
+            "texture_group": "medium",
+            "clay": 38.42,
+            "sand": 18.73,
+            "silt": 42.85,
+            "ph": 8,
+            "soc": 15.85,
+            "om_percent": 2.7,
+            "organic_matter": "high",
+            "nitrogen": 1.27,
+            "k_factor": 0.0372,
+            "ph_band": "alkaline",
+            "sample": {
+                "lat": 33.9435,
+                "lon": -5.5473
+            },
+            "source": "SoilGrids 250 m",
+            "fetched_at": "2026-11-15"
+        },
+        "terrain": {
+            "elevation": 355,
+            "slope_pct": 10.9,
+            "sample": {
+                "lat": 33.9435,
+                "lon": -5.5473
+            },
+            "source": "NASA SRTM 30 m (Open Topo Data)",
+            "fetched_at": "2026-11-15",
+            "class": "S3"
+        },
+        "fire": null,
+        "vegetation": {
+            "years": {
+                "2017": {
+                    "peak": 0.82,
+                    "peak_date": "2017-02-18",
+                    "summer_min": 0.15,
+                    "clear": true,
+                    "evergreen": false
+                }
+            },
+            "n_years": 1,
+            "from": 2017,
+            "to": 2017,
+            "clear_years": 1,
+            "share_clear_pct": 100,
+            "evergreen_years": 0,
+            "pattern": "most",
+            "curve": [
+                0.193,
+                0.15,
+                0.168,
+                0.178,
+                0.288,
+                0.319,
+                0.58,
+                0.54,
+                0.678,
+                0.762,
+                0.816,
+                0.759,
+                0.666,
+                0.604,
+                0.311,
+                0.279,
+                0.218,
+                0.199,
+                0.228,
+                0.191,
+                0.226,
+                0.164,
+                0.153
+            ],
+            "latest": [
+                0.193,
+                0.15,
+                0.168,
+                0.178,
+                0.288,
+                0.319,
+                0.58,
+                0.54,
+                0.678,
+                0.762,
+                0.816,
+                0.759,
+                0.666,
+                0.604,
+                0.311,
+                0.279,
+                0.218,
+                0.199,
+                0.228,
+                0.191,
+                0.226,
+                0.164,
+                0.153
+            ],
+            "sample": {
+                "lat": 33.9435,
+                "lon": -5.5473
+            }
+        },
+        "erosion": {
+            "level": "high",
+            "points": 5,
+            "k": 0.0372,
+            "k_class": "moderate",
+            "slope_pct": 10.9,
+            "rain_level": "moderate"
+        },
+        "climate": {
+            "temperature": {
+                "baseline_mean": 18.7,
+                "recent_mean": 19.7,
+                "recent_from": 2016,
+                "recent_to": 2025,
+                "slope_per_decade": 0.27,
+                "confidence": "strong",
+                "from": 1981,
+                "to": 2025
+            },
+            "season_rain": {
+                "n": 45,
+                "from": 1982,
+                "to": 2026,
+                "median": 496.8,
+                "p20": 364.38,
+                "p80": 640.96,
+                "bad_year": 364.38,
+                "bad_percentile": 20,
+                "recent_mean": 514.82,
+                "recent_from": 2017,
+                "recent_to": 2026,
+                "baseline_mean": 560.49,
+                "slope_per_decade": 10.074,
+                "p_value": 0.6041,
+                "confidence": "none"
+            },
+            "spring_heat_days": {
+                "n": 46,
+                "from": 1981,
+                "to": 2026,
+                "median": 7.5,
+                "p20": 3,
+                "p80": 13,
+                "bad_year": 13,
+                "bad_percentile": 80,
+                "recent_mean": 12.9,
+                "recent_from": 2017,
+                "recent_to": 2026,
+                "baseline_mean": 7.933,
+                "slope_per_decade": 2.5,
+                "p_value": 0,
+                "confidence": "strong"
+            },
+            "frost_days": {
+                "n": 45,
+                "from": 1982,
+                "to": 2026,
+                "median": 0,
+                "p20": 0,
+                "p80": 1,
+                "bad_year": 1,
+                "bad_percentile": 80,
+                "recent_mean": 0.1,
+                "recent_from": 2017,
+                "recent_to": 2026,
+                "baseline_mean": 0.433,
+                "slope_per_decade": 0,
+                "p_value": 0.2331,
+                "confidence": "none"
+            }
+        },
+        "water": {
+            "drought": {
+                "ratio": 0.75,
+                "median_mm": 541,
+                "threshold_mm": 406,
+                "baseline_pct": 26.7,
+                "baseline_n": 30,
+                "recent_pct": 30,
+                "recent_from": 2017,
+                "recent_to": 2026,
+                "drought_years": [
+                    2022,
+                    2023,
+                    2024
+                ],
+                "class": "S2"
+            },
+            "wetness": {
+                "n": 45,
+                "from": 1982,
+                "to": 2026,
+                "median": 0.685,
+                "p20": 0.618,
+                "p80": 0.75,
+                "bad_year": 0.618,
+                "bad_percentile": 20,
+                "recent_mean": 0.682,
+                "recent_from": 2017,
+                "recent_to": 2026,
+                "baseline_mean": 0.705,
+                "slope_per_decade": 0.011,
+                "p_value": 0.3278,
+                "confidence": "none"
+            },
+            "irrigation": {
+                "crops": {
+                    "durum_wheat": {
+                        "median_raw": 351.6,
+                        "median_mm": 350,
+                        "dry_mm": 440,
+                        "m3_median": 18000,
+                        "m3_dry": 22000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "soft_wheat": {
+                        "median_raw": 351.6,
+                        "median_mm": 350,
+                        "dry_mm": 440,
+                        "m3_median": 18000,
+                        "m3_dry": 22000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "barley": {
+                        "median_raw": 336.2,
+                        "median_mm": 340,
+                        "dry_mm": 410,
+                        "m3_median": 17000,
+                        "m3_dry": 21000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "oats": {
+                        "median_raw": 339.1,
+                        "median_mm": 340,
+                        "dry_mm": 430,
+                        "m3_median": 17000,
+                        "m3_dry": 22000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            11,
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "chickpea": {
+                        "median_raw": 477.2,
+                        "median_mm": 480,
+                        "dry_mm": 560,
+                        "m3_median": 24000,
+                        "m3_dry": 28000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7
+                        ]
+                    },
+                    "lentil": {
+                        "median_raw": 329.5,
+                        "median_mm": 330,
+                        "dry_mm": 410,
+                        "m3_median": 16000,
+                        "m3_dry": 21000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "faba_bean": {
+                        "median_raw": 217.6,
+                        "median_mm": 220,
+                        "dry_mm": 290,
+                        "m3_median": 11000,
+                        "m3_dry": 14000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            11,
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5
+                        ]
+                    },
+                    "field_pea": {
+                        "median_raw": 195.1,
+                        "median_mm": 200,
+                        "dry_mm": 270,
+                        "m3_median": 9800,
+                        "m3_dry": 14000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5
+                        ]
+                    },
+                    "vetch_oat": {
+                        "median_raw": 189.6,
+                        "median_mm": 190,
+                        "dry_mm": 230,
+                        "m3_median": 9500,
+                        "m3_dry": 12000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            11,
+                            12,
+                            1,
+                            2,
+                            3,
+                            4
+                        ]
+                    },
+                    "rapeseed": {
+                        "median_raw": 336.2,
+                        "median_mm": 340,
+                        "dry_mm": 430,
+                        "m3_median": 17000,
+                        "m3_dry": 22000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            11,
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "sugar_beet": {
+                        "median_raw": 490.7,
+                        "median_mm": 490,
+                        "dry_mm": 600,
+                        "m3_median": 25000,
+                        "m3_dry": 30000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            10,
+                            11,
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    },
+                    "maize": {
+                        "median_raw": 856.2,
+                        "median_mm": 860,
+                        "dry_mm": 930,
+                        "m3_median": 43000,
+                        "m3_dry": 46000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9
+                        ]
+                    },
+                    "alfalfa": {
+                        "median_raw": 1103.5,
+                        "median_mm": 1100,
+                        "dry_mm": 1190,
+                        "m3_median": 55000,
+                        "m3_dry": 60000,
+                        "seasons": 36,
+                        "from": 1991,
+                        "to": 2026,
+                        "months": [
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6
+                        ]
+                    }
+                },
+                "method": "mixed",
+                "hargreaves_pct": 1,
+                "et0_annual_mm": 1520,
+                "dry_percentile": 80
+            },
+            "heavy_rain": {
+                "mm": 30,
+                "median": 1,
+                "recent_mean": 1.9,
+                "recent_from": 2016,
+                "recent_to": 2025,
+                "max": 7,
+                "slope_per_decade": 0,
+                "confidence": "none",
+                "from": 1981,
+                "to": 2025,
+                "level": "moderate"
+            }
+        },
+        "crops": {
+            "durum_wheat": {
+                "family": "cereal",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S2",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 72.7
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 350,
+                    "water_share": null
+                }
+            },
+            "soft_wheat": {
+                "family": "cereal",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 98.2
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 350,
+                    "water_share": null
+                }
+            },
+            "barley": {
+                "family": "cereal",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 100
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 340,
+                    "water_share": null
+                }
+            },
+            "oats": {
+                "family": "cereal",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S3",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 100
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S3",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 340,
+                    "water_share": null
+                }
+            },
+            "chickpea": {
+                "family": "legume",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 98.2
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 480,
+                    "water_share": null
+                }
+            },
+            "lentil": {
+                "family": "legume",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 100
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 330,
+                    "water_share": null
+                }
+            },
+            "faba_bean": {
+                "family": "legume",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 100
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S1",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 220,
+                    "water_share": null
+                }
+            },
+            "field_pea": {
+                "family": "legume",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 87.3
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S1",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 200,
+                    "water_share": null
+                }
+            },
+            "vetch_oat": {
+                "family": "legume",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 87.3
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "irrigation": "S1",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 190,
+                    "water_share": null
+                }
+            },
+            "rapeseed": {
+                "family": "brassica",
+                "rainfed": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "rain": "S2",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 72.7
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S2",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S2",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 340,
+                    "water_share": null
+                }
+            },
+            "sugar_beet": {
+                "family": "root",
+                "rainfed": {
+                    "class": "N",
+                    "limiting": "water_mode",
+                    "factors": {
+                        "water_mode": "N",
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 100
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "slope",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 490,
+                    "water_share": null
+                }
+            },
+            "maize": {
+                "family": "cereal",
+                "rainfed": {
+                    "class": "N",
+                    "limiting": "water_mode",
+                    "factors": {
+                        "water_mode": "N",
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S2",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 72.7
+                },
+                "irrigated": {
+                    "class": "S3",
+                    "limiting": "irrigation",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "S3",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 860,
+                    "water_share": null
+                }
+            },
+            "alfalfa": {
+                "family": "legume",
+                "rainfed": {
+                    "class": "N",
+                    "limiting": "water_mode",
+                    "factors": {
+                        "water_mode": "N",
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "rain": "S1",
+                        "drought": "S2",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": null,
+                    "water_share": 87.3
+                },
+                "irrigated": {
+                    "class": "N",
+                    "limiting": "irrigation",
+                    "factors": {
+                        "texture": "S1",
+                        "ph": "S1",
+                        "organic_carbon": "S1",
+                        "irrigation": "N",
+                        "slope": "S3",
+                        "spring_heat": "S1",
+                        "frost": "S1"
+                    },
+                    "irrigation_mm": 1100,
+                    "water_share": null
+                }
+            }
+        },
+        "rotations": [
+            {
+                "sequence": [
+                    "chickpea",
+                    "barley",
+                    "faba_bean"
+                ],
+                "score": 87,
+                "confidence": "medium"
+            },
+            {
+                "sequence": [
+                    "faba_bean",
+                    "barley",
+                    "chickpea"
+                ],
+                "score": 87,
+                "confidence": "medium"
+            },
+            {
+                "sequence": [
+                    "lentil",
+                    "barley",
+                    "chickpea"
+                ],
+                "score": 86,
+                "confidence": "medium"
+            }
+        ],
+        "not_assessed": [
+            "fire"
+        ],
+        "assumptions": [
+            "land_check.water.kc_stages",
+            "land_check.water.dry_percentile",
+            "crops.crops.vetch_oat.kc",
+            "land_check.factors.drought.ratio",
+            "land_check.factors.drought.s1",
+            "land_check.factors.drought.s2",
+            "land_check.factors.ph.s2_margin",
+            "land_check.factors.organic_carbon.classes",
+            "land_check.factors.rain.s1",
+            "land_check.factors.rain.s2",
+            "land_check.factors.slope.s1",
+            "land_check.factors.slope.s2",
+            "land_check.factors.slope.s3",
+            "land_check.factors.spring_heat.sensitive",
+            "land_check.factors.frost.sensitive",
+            "land_check.factors.irrigation.s1",
+            "land_check.factors.irrigation.s2",
+            "land_check.factors.spring_heat.tolerant",
+            "land_check.factors.frost.tolerant",
+            "land_check.factors.irrigation.s3",
+            "land_check.heavy_rain.mm",
+            "land_check.heavy_rain.levels",
+            "land_check.vegetation.min_valid",
+            "land_check.vegetation.peak_min",
+            "land_check.vegetation.amplitude_min",
+            "land_check.vegetation.evergreen_min",
+            "land_check.vegetation.share_levels",
+            "land_check.erosion.k_classes",
+            "land_check.erosion.slope_points",
+            "land_check.erosion.k_points",
+            "land_check.erosion.rain_points",
+            "land_check.erosion.levels",
+            "land_check.confidence.far_km",
+            "land_check.confidence.few_seasons",
+            "land_check.confidence.high_max",
+            "land_check.confidence.medium_max",
+            "land_check.confidence.et0_fallback_pct"
+        ]
+    },
+    "labels": {
+        "class": "S3 · Peu apte",
+        "limiting": "Pente",
+        "confidence": "Moyenne"
+    },
+    "planner_url": "http://127.0.0.1:8010/planner?city=13"
+}

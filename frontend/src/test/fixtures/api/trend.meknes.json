@@ -1,0 +1,1913 @@
+{
+    "city": {
+        "id": 13,
+        "name": "Meknès"
+    },
+    "period": {
+        "from": 1981,
+        "to": 2025
+    },
+    "baseline": {
+        "from": 1991,
+        "to": 2020
+    },
+    "temperature": {
+        "unit": "°C",
+        "series": [
+            {
+                "year": 1981,
+                "value": 18.78
+            },
+            {
+                "year": 1982,
+                "value": 17.72
+            },
+            {
+                "year": 1983,
+                "value": 18.93
+            },
+            {
+                "year": 1984,
+                "value": 18.01
+            },
+            {
+                "year": 1985,
+                "value": 18.94
+            },
+            {
+                "year": 1986,
+                "value": 18.1
+            },
+            {
+                "year": 1987,
+                "value": 18.96
+            },
+            {
+                "year": 1988,
+                "value": 18.59
+            },
+            {
+                "year": 1989,
+                "value": 19
+            },
+            {
+                "year": 1990,
+                "value": 18.93
+            },
+            {
+                "year": 1991,
+                "value": 18.11
+            },
+            {
+                "year": 1992,
+                "value": 18.14
+            },
+            {
+                "year": 1993,
+                "value": 17.5
+            },
+            {
+                "year": 1994,
+                "value": 18.73
+            },
+            {
+                "year": 1995,
+                "value": 19.21
+            },
+            {
+                "year": 1996,
+                "value": 17.82
+            },
+            {
+                "year": 1997,
+                "value": 18.7
+            },
+            {
+                "year": 1998,
+                "value": 19.01
+            },
+            {
+                "year": 1999,
+                "value": 18.48
+            },
+            {
+                "year": 2000,
+                "value": 19.13
+            },
+            {
+                "year": 2001,
+                "value": 19.23
+            },
+            {
+                "year": 2002,
+                "value": 18.76
+            },
+            {
+                "year": 2003,
+                "value": 19.13
+            },
+            {
+                "year": 2004,
+                "value": 18.83
+            },
+            {
+                "year": 2005,
+                "value": 19.08
+            },
+            {
+                "year": 2006,
+                "value": 18.91
+            },
+            {
+                "year": 2007,
+                "value": 18.28
+            },
+            {
+                "year": 2008,
+                "value": 18.28
+            },
+            {
+                "year": 2009,
+                "value": 18.85
+            },
+            {
+                "year": 2010,
+                "value": 18.86
+            },
+            {
+                "year": 2011,
+                "value": 18.83
+            },
+            {
+                "year": 2012,
+                "value": 18.51
+            },
+            {
+                "year": 2013,
+                "value": 18.14
+            },
+            {
+                "year": 2014,
+                "value": 18.68
+            },
+            {
+                "year": 2015,
+                "value": 19.19
+            },
+            {
+                "year": 2016,
+                "value": 19.4
+            },
+            {
+                "year": 2017,
+                "value": 20.03
+            },
+            {
+                "year": 2018,
+                "value": 17.36
+            },
+            {
+                "year": 2019,
+                "value": 18.75
+            },
+            {
+                "year": 2020,
+                "value": 19.89
+            },
+            {
+                "year": 2021,
+                "value": 19.2
+            },
+            {
+                "year": 2022,
+                "value": 20.85
+            },
+            {
+                "year": 2023,
+                "value": 20.71
+            },
+            {
+                "year": 2024,
+                "value": 20.53
+            },
+            {
+                "year": 2025,
+                "value": 20.08
+            }
+        ],
+        "anomalies": [
+            {
+                "year": 1981,
+                "value": 0.05
+            },
+            {
+                "year": 1982,
+                "value": -1.01
+            },
+            {
+                "year": 1983,
+                "value": 0.21
+            },
+            {
+                "year": 1984,
+                "value": -0.71
+            },
+            {
+                "year": 1985,
+                "value": 0.21
+            },
+            {
+                "year": 1986,
+                "value": -0.62
+            },
+            {
+                "year": 1987,
+                "value": 0.23
+            },
+            {
+                "year": 1988,
+                "value": -0.14
+            },
+            {
+                "year": 1989,
+                "value": 0.27
+            },
+            {
+                "year": 1990,
+                "value": 0.2
+            },
+            {
+                "year": 1991,
+                "value": -0.61
+            },
+            {
+                "year": 1992,
+                "value": -0.59
+            },
+            {
+                "year": 1993,
+                "value": -1.23
+            },
+            {
+                "year": 1994,
+                "value": 0
+            },
+            {
+                "year": 1995,
+                "value": 0.48
+            },
+            {
+                "year": 1996,
+                "value": -0.91
+            },
+            {
+                "year": 1997,
+                "value": -0.02
+            },
+            {
+                "year": 1998,
+                "value": 0.28
+            },
+            {
+                "year": 1999,
+                "value": -0.25
+            },
+            {
+                "year": 2000,
+                "value": 0.4
+            },
+            {
+                "year": 2001,
+                "value": 0.5
+            },
+            {
+                "year": 2002,
+                "value": 0.03
+            },
+            {
+                "year": 2003,
+                "value": 0.41
+            },
+            {
+                "year": 2004,
+                "value": 0.1
+            },
+            {
+                "year": 2005,
+                "value": 0.35
+            },
+            {
+                "year": 2006,
+                "value": 0.18
+            },
+            {
+                "year": 2007,
+                "value": -0.45
+            },
+            {
+                "year": 2008,
+                "value": -0.44
+            },
+            {
+                "year": 2009,
+                "value": 0.12
+            },
+            {
+                "year": 2010,
+                "value": 0.14
+            },
+            {
+                "year": 2011,
+                "value": 0.1
+            },
+            {
+                "year": 2012,
+                "value": -0.22
+            },
+            {
+                "year": 2013,
+                "value": -0.59
+            },
+            {
+                "year": 2014,
+                "value": -0.05
+            },
+            {
+                "year": 2015,
+                "value": 0.46
+            },
+            {
+                "year": 2016,
+                "value": 0.68
+            },
+            {
+                "year": 2017,
+                "value": 1.3
+            },
+            {
+                "year": 2018,
+                "value": -1.37
+            },
+            {
+                "year": 2019,
+                "value": 0.03
+            },
+            {
+                "year": 2020,
+                "value": 1.16
+            },
+            {
+                "year": 2021,
+                "value": 0.47
+            },
+            {
+                "year": 2022,
+                "value": 2.12
+            },
+            {
+                "year": 2023,
+                "value": 1.98
+            },
+            {
+                "year": 2024,
+                "value": 1.8
+            },
+            {
+                "year": 2025,
+                "value": 1.35
+            }
+        ],
+        "baseline_mean": 18.73,
+        "slope_per_year": 0.027287157287157134,
+        "intercept": -35.79778860028829,
+        "slope_per_decade": 0.27,
+        "pct_per_decade": 1.5,
+        "p_value": 0.0014,
+        "mk_z": 3.199,
+        "confidence": "strong",
+        "confidence_label": "Preuve forte",
+        "sentence": "Depuis 1981, Meknès s’est réchauffée d’environ 0,3 °C par décennie. Il est très peu probable que cette tendance soit due au hasard."
+    },
+    "precipitation": {
+        "unit": "mm",
+        "series": [
+            {
+                "year": 1981,
+                "value": 412
+            },
+            {
+                "year": 1982,
+                "value": 763
+            },
+            {
+                "year": 1983,
+                "value": 414
+            },
+            {
+                "year": 1984,
+                "value": 441
+            },
+            {
+                "year": 1985,
+                "value": 339
+            },
+            {
+                "year": 1986,
+                "value": 533
+            },
+            {
+                "year": 1987,
+                "value": 634
+            },
+            {
+                "year": 1988,
+                "value": 455
+            },
+            {
+                "year": 1989,
+                "value": 622
+            },
+            {
+                "year": 1990,
+                "value": 545
+            },
+            {
+                "year": 1991,
+                "value": 478
+            },
+            {
+                "year": 1992,
+                "value": 427
+            },
+            {
+                "year": 1993,
+                "value": 434
+            },
+            {
+                "year": 1994,
+                "value": 360
+            },
+            {
+                "year": 1995,
+                "value": 412
+            },
+            {
+                "year": 1996,
+                "value": 999
+            },
+            {
+                "year": 1997,
+                "value": 717
+            },
+            {
+                "year": 1998,
+                "value": 385
+            },
+            {
+                "year": 1999,
+                "value": 444
+            },
+            {
+                "year": 2000,
+                "value": 520
+            },
+            {
+                "year": 2001,
+                "value": 374
+            },
+            {
+                "year": 2002,
+                "value": 599
+            },
+            {
+                "year": 2003,
+                "value": 645
+            },
+            {
+                "year": 2004,
+                "value": 487
+            },
+            {
+                "year": 2005,
+                "value": 315
+            },
+            {
+                "year": 2006,
+                "value": 547
+            },
+            {
+                "year": 2007,
+                "value": 467
+            },
+            {
+                "year": 2008,
+                "value": 769
+            },
+            {
+                "year": 2009,
+                "value": 816
+            },
+            {
+                "year": 2010,
+                "value": 1116
+            },
+            {
+                "year": 2011,
+                "value": 756
+            },
+            {
+                "year": 2012,
+                "value": 597
+            },
+            {
+                "year": 2013,
+                "value": 730
+            },
+            {
+                "year": 2014,
+                "value": 633
+            },
+            {
+                "year": 2015,
+                "value": 353
+            },
+            {
+                "year": 2016,
+                "value": 617
+            },
+            {
+                "year": 2017,
+                "value": 358
+            },
+            {
+                "year": 2018,
+                "value": 1081
+            },
+            {
+                "year": 2019,
+                "value": 353
+            },
+            {
+                "year": 2020,
+                "value": 554
+            },
+            {
+                "year": 2021,
+                "value": 486
+            },
+            {
+                "year": 2022,
+                "value": 393
+            },
+            {
+                "year": 2023,
+                "value": 273
+            },
+            {
+                "year": 2024,
+                "value": 377
+            },
+            {
+                "year": 2025,
+                "value": 701
+            }
+        ],
+        "anomalies": [
+            {
+                "year": 1981,
+                "value": -165.92
+            },
+            {
+                "year": 1982,
+                "value": 185.17
+            },
+            {
+                "year": 1983,
+                "value": -163.82
+            },
+            {
+                "year": 1984,
+                "value": -137.48
+            },
+            {
+                "year": 1985,
+                "value": -238.98
+            },
+            {
+                "year": 1986,
+                "value": -45.25
+            },
+            {
+                "year": 1987,
+                "value": 56.16
+            },
+            {
+                "year": 1988,
+                "value": -122.83
+            },
+            {
+                "year": 1989,
+                "value": 44.25
+            },
+            {
+                "year": 1990,
+                "value": -33.19
+            },
+            {
+                "year": 1991,
+                "value": -100.3
+            },
+            {
+                "year": 1992,
+                "value": -150.99
+            },
+            {
+                "year": 1993,
+                "value": -143.62
+            },
+            {
+                "year": 1994,
+                "value": -217.94
+            },
+            {
+                "year": 1995,
+                "value": -166.37
+            },
+            {
+                "year": 1996,
+                "value": 421.42
+            },
+            {
+                "year": 1997,
+                "value": 139.42
+            },
+            {
+                "year": 1998,
+                "value": -193.34
+            },
+            {
+                "year": 1999,
+                "value": -134.5
+            },
+            {
+                "year": 2000,
+                "value": -58.34
+            },
+            {
+                "year": 2001,
+                "value": -204
+            },
+            {
+                "year": 2002,
+                "value": 21.01
+            },
+            {
+                "year": 2003,
+                "value": 66.67
+            },
+            {
+                "year": 2004,
+                "value": -91.47
+            },
+            {
+                "year": 2005,
+                "value": -263.5
+            },
+            {
+                "year": 2006,
+                "value": -30.88
+            },
+            {
+                "year": 2007,
+                "value": -111.41
+            },
+            {
+                "year": 2008,
+                "value": 191.01
+            },
+            {
+                "year": 2009,
+                "value": 237.99
+            },
+            {
+                "year": 2010,
+                "value": 538.14
+            },
+            {
+                "year": 2011,
+                "value": 177.85
+            },
+            {
+                "year": 2012,
+                "value": 19
+            },
+            {
+                "year": 2013,
+                "value": 152.06
+            },
+            {
+                "year": 2014,
+                "value": 55.13
+            },
+            {
+                "year": 2015,
+                "value": -225.33
+            },
+            {
+                "year": 2016,
+                "value": 39.01
+            },
+            {
+                "year": 2017,
+                "value": -220.35
+            },
+            {
+                "year": 2018,
+                "value": 502.92
+            },
+            {
+                "year": 2019,
+                "value": -225.11
+            },
+            {
+                "year": 2020,
+                "value": -24.19
+            },
+            {
+                "year": 2021,
+                "value": -91.9
+            },
+            {
+                "year": 2022,
+                "value": -185.47
+            },
+            {
+                "year": 2023,
+                "value": -304.83
+            },
+            {
+                "year": 2024,
+                "value": -201.09
+            },
+            {
+                "year": 2025,
+                "value": 122.96
+            }
+        ],
+        "baseline_mean": 578.07,
+        "slope_per_year": 0.6680528846153859,
+        "intercept": -852.1779807692335,
+        "slope_per_decade": 6.68,
+        "pct_per_decade": 1.2,
+        "p_value": 0.7468,
+        "mk_z": 0.323,
+        "confidence": "none",
+        "confidence_label": "Pas de tendance claire",
+        "sentence": "Depuis 1981, la pluie annuelle à Meknès a augmenté d’environ 1 % par décennie (environ 7 mm). Cette évolution ne se distingue pas des variations naturelles d’une année à l’autre."
+    },
+    "indicators": {
+        "hot_days": {
+            "unit": "days",
+            "series": [
+                {
+                    "year": 1981,
+                    "value": 66
+                },
+                {
+                    "year": 1982,
+                    "value": 41
+                },
+                {
+                    "year": 1983,
+                    "value": 58
+                },
+                {
+                    "year": 1984,
+                    "value": 62
+                },
+                {
+                    "year": 1985,
+                    "value": 83
+                },
+                {
+                    "year": 1986,
+                    "value": 67
+                },
+                {
+                    "year": 1987,
+                    "value": 54
+                },
+                {
+                    "year": 1988,
+                    "value": 69
+                },
+                {
+                    "year": 1989,
+                    "value": 70
+                },
+                {
+                    "year": 1990,
+                    "value": 61
+                },
+                {
+                    "year": 1991,
+                    "value": 73
+                },
+                {
+                    "year": 1992,
+                    "value": 56
+                },
+                {
+                    "year": 1993,
+                    "value": 55
+                },
+                {
+                    "year": 1994,
+                    "value": 75
+                },
+                {
+                    "year": 1995,
+                    "value": 49
+                },
+                {
+                    "year": 1996,
+                    "value": 40
+                },
+                {
+                    "year": 1997,
+                    "value": 43
+                },
+                {
+                    "year": 1998,
+                    "value": 65
+                },
+                {
+                    "year": 1999,
+                    "value": 71
+                },
+                {
+                    "year": 2000,
+                    "value": 83
+                },
+                {
+                    "year": 2001,
+                    "value": 75
+                },
+                {
+                    "year": 2002,
+                    "value": 48
+                },
+                {
+                    "year": 2003,
+                    "value": 75
+                },
+                {
+                    "year": 2004,
+                    "value": 79
+                },
+                {
+                    "year": 2005,
+                    "value": 87
+                },
+                {
+                    "year": 2006,
+                    "value": 73
+                },
+                {
+                    "year": 2007,
+                    "value": 55
+                },
+                {
+                    "year": 2008,
+                    "value": 68
+                },
+                {
+                    "year": 2009,
+                    "value": 61
+                },
+                {
+                    "year": 2010,
+                    "value": 65
+                },
+                {
+                    "year": 2011,
+                    "value": 62
+                },
+                {
+                    "year": 2012,
+                    "value": 79
+                },
+                {
+                    "year": 2013,
+                    "value": 56
+                },
+                {
+                    "year": 2014,
+                    "value": 53
+                },
+                {
+                    "year": 2015,
+                    "value": 67
+                },
+                {
+                    "year": 2016,
+                    "value": 88
+                },
+                {
+                    "year": 2017,
+                    "value": 92
+                },
+                {
+                    "year": 2018,
+                    "value": 37
+                },
+                {
+                    "year": 2019,
+                    "value": 61
+                },
+                {
+                    "year": 2020,
+                    "value": 84
+                },
+                {
+                    "year": 2021,
+                    "value": 64
+                },
+                {
+                    "year": 2022,
+                    "value": 88
+                },
+                {
+                    "year": 2023,
+                    "value": 96
+                },
+                {
+                    "year": 2024,
+                    "value": 80
+                },
+                {
+                    "year": 2025,
+                    "value": 95
+                }
+            ],
+            "anomalies": [
+                {
+                    "year": 1981,
+                    "value": 0.17
+                },
+                {
+                    "year": 1982,
+                    "value": -24.83
+                },
+                {
+                    "year": 1983,
+                    "value": -7.83
+                },
+                {
+                    "year": 1984,
+                    "value": -3.83
+                },
+                {
+                    "year": 1985,
+                    "value": 17.17
+                },
+                {
+                    "year": 1986,
+                    "value": 1.17
+                },
+                {
+                    "year": 1987,
+                    "value": -11.83
+                },
+                {
+                    "year": 1988,
+                    "value": 3.17
+                },
+                {
+                    "year": 1989,
+                    "value": 4.17
+                },
+                {
+                    "year": 1990,
+                    "value": -4.83
+                },
+                {
+                    "year": 1991,
+                    "value": 7.17
+                },
+                {
+                    "year": 1992,
+                    "value": -9.83
+                },
+                {
+                    "year": 1993,
+                    "value": -10.83
+                },
+                {
+                    "year": 1994,
+                    "value": 9.17
+                },
+                {
+                    "year": 1995,
+                    "value": -16.83
+                },
+                {
+                    "year": 1996,
+                    "value": -25.83
+                },
+                {
+                    "year": 1997,
+                    "value": -22.83
+                },
+                {
+                    "year": 1998,
+                    "value": -0.83
+                },
+                {
+                    "year": 1999,
+                    "value": 5.17
+                },
+                {
+                    "year": 2000,
+                    "value": 17.17
+                },
+                {
+                    "year": 2001,
+                    "value": 9.17
+                },
+                {
+                    "year": 2002,
+                    "value": -17.83
+                },
+                {
+                    "year": 2003,
+                    "value": 9.17
+                },
+                {
+                    "year": 2004,
+                    "value": 13.17
+                },
+                {
+                    "year": 2005,
+                    "value": 21.17
+                },
+                {
+                    "year": 2006,
+                    "value": 7.17
+                },
+                {
+                    "year": 2007,
+                    "value": -10.83
+                },
+                {
+                    "year": 2008,
+                    "value": 2.17
+                },
+                {
+                    "year": 2009,
+                    "value": -4.83
+                },
+                {
+                    "year": 2010,
+                    "value": -0.83
+                },
+                {
+                    "year": 2011,
+                    "value": -3.83
+                },
+                {
+                    "year": 2012,
+                    "value": 13.17
+                },
+                {
+                    "year": 2013,
+                    "value": -9.83
+                },
+                {
+                    "year": 2014,
+                    "value": -12.83
+                },
+                {
+                    "year": 2015,
+                    "value": 1.17
+                },
+                {
+                    "year": 2016,
+                    "value": 22.17
+                },
+                {
+                    "year": 2017,
+                    "value": 26.17
+                },
+                {
+                    "year": 2018,
+                    "value": -28.83
+                },
+                {
+                    "year": 2019,
+                    "value": -4.83
+                },
+                {
+                    "year": 2020,
+                    "value": 18.17
+                },
+                {
+                    "year": 2021,
+                    "value": -1.83
+                },
+                {
+                    "year": 2022,
+                    "value": 22.17
+                },
+                {
+                    "year": 2023,
+                    "value": 30.17
+                },
+                {
+                    "year": 2024,
+                    "value": 14.17
+                },
+                {
+                    "year": 2025,
+                    "value": 29.17
+                }
+            ],
+            "baseline_mean": 65.83,
+            "slope_per_year": 0.4696691176470588,
+            "intercept": -870.6102941176471,
+            "slope_per_decade": 4.7,
+            "pct_per_decade": 7.1,
+            "p_value": 0.016,
+            "mk_z": 2.408,
+            "confidence": "evidence",
+            "confidence_label": "Preuve",
+            "recent_mean": 79,
+            "recent_from": 2016,
+            "recent_to": 2025,
+            "sentence": "Depuis 1981, Meknès compte environ 4,7 jours très chauds de plus par an à chaque décennie. Cette tendance est probablement réelle, avec un peu moins de certitude."
+        },
+        "dry_days": {
+            "unit": "days",
+            "series": [
+                {
+                    "year": 1981,
+                    "value": 301
+                },
+                {
+                    "year": 1982,
+                    "value": 267
+                },
+                {
+                    "year": 1983,
+                    "value": 301
+                },
+                {
+                    "year": 1984,
+                    "value": 284
+                },
+                {
+                    "year": 1985,
+                    "value": 293
+                },
+                {
+                    "year": 1986,
+                    "value": 280
+                },
+                {
+                    "year": 1987,
+                    "value": 278
+                },
+                {
+                    "year": 1988,
+                    "value": 300
+                },
+                {
+                    "year": 1989,
+                    "value": 280
+                },
+                {
+                    "year": 1990,
+                    "value": 274
+                },
+                {
+                    "year": 1991,
+                    "value": 294
+                },
+                {
+                    "year": 1992,
+                    "value": 303
+                },
+                {
+                    "year": 1993,
+                    "value": 297
+                },
+                {
+                    "year": 1994,
+                    "value": 314
+                },
+                {
+                    "year": 1995,
+                    "value": 305
+                },
+                {
+                    "year": 1996,
+                    "value": 243
+                },
+                {
+                    "year": 1997,
+                    "value": 274
+                },
+                {
+                    "year": 1998,
+                    "value": 312
+                },
+                {
+                    "year": 1999,
+                    "value": 294
+                },
+                {
+                    "year": 2000,
+                    "value": 303
+                },
+                {
+                    "year": 2001,
+                    "value": 308
+                },
+                {
+                    "year": 2002,
+                    "value": 296
+                },
+                {
+                    "year": 2003,
+                    "value": 278
+                },
+                {
+                    "year": 2004,
+                    "value": 286
+                },
+                {
+                    "year": 2005,
+                    "value": 322
+                },
+                {
+                    "year": 2006,
+                    "value": 296
+                },
+                {
+                    "year": 2007,
+                    "value": 301
+                },
+                {
+                    "year": 2008,
+                    "value": 277
+                },
+                {
+                    "year": 2009,
+                    "value": 275
+                },
+                {
+                    "year": 2010,
+                    "value": 250
+                },
+                {
+                    "year": 2011,
+                    "value": 288
+                },
+                {
+                    "year": 2012,
+                    "value": 301
+                },
+                {
+                    "year": 2013,
+                    "value": 276
+                },
+                {
+                    "year": 2014,
+                    "value": 283
+                },
+                {
+                    "year": 2015,
+                    "value": 296
+                },
+                {
+                    "year": 2016,
+                    "value": 291
+                },
+                {
+                    "year": 2017,
+                    "value": 318
+                },
+                {
+                    "year": 2018,
+                    "value": 260
+                },
+                {
+                    "year": 2019,
+                    "value": 309
+                },
+                {
+                    "year": 2020,
+                    "value": 300
+                },
+                {
+                    "year": 2021,
+                    "value": 295
+                },
+                {
+                    "year": 2022,
+                    "value": 314
+                },
+                {
+                    "year": 2023,
+                    "value": 309
+                },
+                {
+                    "year": 2024,
+                    "value": 308
+                },
+                {
+                    "year": 2025,
+                    "value": 282
+                }
+            ],
+            "anomalies": [
+                {
+                    "year": 1981,
+                    "value": 9.33
+                },
+                {
+                    "year": 1982,
+                    "value": -24.67
+                },
+                {
+                    "year": 1983,
+                    "value": 9.33
+                },
+                {
+                    "year": 1984,
+                    "value": -7.67
+                },
+                {
+                    "year": 1985,
+                    "value": 1.33
+                },
+                {
+                    "year": 1986,
+                    "value": -11.67
+                },
+                {
+                    "year": 1987,
+                    "value": -13.67
+                },
+                {
+                    "year": 1988,
+                    "value": 8.33
+                },
+                {
+                    "year": 1989,
+                    "value": -11.67
+                },
+                {
+                    "year": 1990,
+                    "value": -17.67
+                },
+                {
+                    "year": 1991,
+                    "value": 2.33
+                },
+                {
+                    "year": 1992,
+                    "value": 11.33
+                },
+                {
+                    "year": 1993,
+                    "value": 5.33
+                },
+                {
+                    "year": 1994,
+                    "value": 22.33
+                },
+                {
+                    "year": 1995,
+                    "value": 13.33
+                },
+                {
+                    "year": 1996,
+                    "value": -48.67
+                },
+                {
+                    "year": 1997,
+                    "value": -17.67
+                },
+                {
+                    "year": 1998,
+                    "value": 20.33
+                },
+                {
+                    "year": 1999,
+                    "value": 2.33
+                },
+                {
+                    "year": 2000,
+                    "value": 11.33
+                },
+                {
+                    "year": 2001,
+                    "value": 16.33
+                },
+                {
+                    "year": 2002,
+                    "value": 4.33
+                },
+                {
+                    "year": 2003,
+                    "value": -13.67
+                },
+                {
+                    "year": 2004,
+                    "value": -5.67
+                },
+                {
+                    "year": 2005,
+                    "value": 30.33
+                },
+                {
+                    "year": 2006,
+                    "value": 4.33
+                },
+                {
+                    "year": 2007,
+                    "value": 9.33
+                },
+                {
+                    "year": 2008,
+                    "value": -14.67
+                },
+                {
+                    "year": 2009,
+                    "value": -16.67
+                },
+                {
+                    "year": 2010,
+                    "value": -41.67
+                },
+                {
+                    "year": 2011,
+                    "value": -3.67
+                },
+                {
+                    "year": 2012,
+                    "value": 9.33
+                },
+                {
+                    "year": 2013,
+                    "value": -15.67
+                },
+                {
+                    "year": 2014,
+                    "value": -8.67
+                },
+                {
+                    "year": 2015,
+                    "value": 4.33
+                },
+                {
+                    "year": 2016,
+                    "value": -0.67
+                },
+                {
+                    "year": 2017,
+                    "value": 26.33
+                },
+                {
+                    "year": 2018,
+                    "value": -31.67
+                },
+                {
+                    "year": 2019,
+                    "value": 17.33
+                },
+                {
+                    "year": 2020,
+                    "value": 8.33
+                },
+                {
+                    "year": 2021,
+                    "value": 3.33
+                },
+                {
+                    "year": 2022,
+                    "value": 22.33
+                },
+                {
+                    "year": 2023,
+                    "value": 17.33
+                },
+                {
+                    "year": 2024,
+                    "value": 16.33
+                },
+                {
+                    "year": 2025,
+                    "value": -9.67
+                }
+            ],
+            "baseline_mean": 291.67,
+            "slope_per_year": 0.1967741935483871,
+            "intercept": -98.72903225806454,
+            "slope_per_decade": 1.97,
+            "pct_per_decade": 0.7,
+            "p_value": 0.3039,
+            "mk_z": 1.028,
+            "confidence": "none",
+            "confidence_label": "Pas de tendance claire",
+            "recent_mean": 299,
+            "recent_from": 2016,
+            "recent_to": 2025,
+            "sentence": "Depuis 1981, Meknès compte environ 2,0 jours secs de plus par an à chaque décennie. Cette évolution ne se distingue pas des variations naturelles d’une année à l’autre."
+        },
+        "max_dry_spell": {
+            "unit": "days",
+            "series": [
+                {
+                    "year": 1981,
+                    "value": 80
+                },
+                {
+                    "year": 1982,
+                    "value": 52
+                },
+                {
+                    "year": 1983,
+                    "value": 99
+                },
+                {
+                    "year": 1984,
+                    "value": 49
+                },
+                {
+                    "year": 1985,
+                    "value": 63
+                },
+                {
+                    "year": 1986,
+                    "value": 39
+                },
+                {
+                    "year": 1987,
+                    "value": 76
+                },
+                {
+                    "year": 1988,
+                    "value": 102
+                },
+                {
+                    "year": 1989,
+                    "value": 40
+                },
+                {
+                    "year": 1990,
+                    "value": 70
+                },
+                {
+                    "year": 1991,
+                    "value": 61
+                },
+                {
+                    "year": 1992,
+                    "value": 48
+                },
+                {
+                    "year": 1993,
+                    "value": 70
+                },
+                {
+                    "year": 1994,
+                    "value": 59
+                },
+                {
+                    "year": 1995,
+                    "value": 42
+                },
+                {
+                    "year": 1996,
+                    "value": 52
+                },
+                {
+                    "year": 1997,
+                    "value": 50
+                },
+                {
+                    "year": 1998,
+                    "value": 94
+                },
+                {
+                    "year": 1999,
+                    "value": 113
+                },
+                {
+                    "year": 2000,
+                    "value": 77
+                },
+                {
+                    "year": 2001,
+                    "value": 86
+                },
+                {
+                    "year": 2002,
+                    "value": 87
+                },
+                {
+                    "year": 2003,
+                    "value": 56
+                },
+                {
+                    "year": 2004,
+                    "value": 45
+                },
+                {
+                    "year": 2005,
+                    "value": 85
+                },
+                {
+                    "year": 2006,
+                    "value": 34
+                },
+                {
+                    "year": 2007,
+                    "value": 60
+                },
+                {
+                    "year": 2008,
+                    "value": 95
+                },
+                {
+                    "year": 2009,
+                    "value": 49
+                },
+                {
+                    "year": 2010,
+                    "value": 28
+                },
+                {
+                    "year": 2011,
+                    "value": 82
+                },
+                {
+                    "year": 2012,
+                    "value": 55
+                },
+                {
+                    "year": 2013,
+                    "value": 62
+                },
+                {
+                    "year": 2014,
+                    "value": 89
+                },
+                {
+                    "year": 2015,
+                    "value": 38
+                },
+                {
+                    "year": 2016,
+                    "value": 58
+                },
+                {
+                    "year": 2017,
+                    "value": 99
+                },
+                {
+                    "year": 2018,
+                    "value": 91
+                },
+                {
+                    "year": 2019,
+                    "value": 84
+                },
+                {
+                    "year": 2020,
+                    "value": 53
+                },
+                {
+                    "year": 2021,
+                    "value": 105
+                },
+                {
+                    "year": 2022,
+                    "value": 60
+                },
+                {
+                    "year": 2023,
+                    "value": 50
+                },
+                {
+                    "year": 2024,
+                    "value": 103
+                },
+                {
+                    "year": 2025,
+                    "value": 50
+                }
+            ],
+            "anomalies": [
+                {
+                    "year": 1981,
+                    "value": 13.27
+                },
+                {
+                    "year": 1982,
+                    "value": -14.73
+                },
+                {
+                    "year": 1983,
+                    "value": 32.27
+                },
+                {
+                    "year": 1984,
+                    "value": -17.73
+                },
+                {
+                    "year": 1985,
+                    "value": -3.73
+                },
+                {
+                    "year": 1986,
+                    "value": -27.73
+                },
+                {
+                    "year": 1987,
+                    "value": 9.27
+                },
+                {
+                    "year": 1988,
+                    "value": 35.27
+                },
+                {
+                    "year": 1989,
+                    "value": -26.73
+                },
+                {
+                    "year": 1990,
+                    "value": 3.27
+                },
+                {
+                    "year": 1991,
+                    "value": -5.73
+                },
+                {
+                    "year": 1992,
+                    "value": -18.73
+                },
+                {
+                    "year": 1993,
+                    "value": 3.27
+                },
+                {
+                    "year": 1994,
+                    "value": -7.73
+                },
+                {
+                    "year": 1995,
+                    "value": -24.73
+                },
+                {
+                    "year": 1996,
+                    "value": -14.73
+                },
+                {
+                    "year": 1997,
+                    "value": -16.73
+                },
+                {
+                    "year": 1998,
+                    "value": 27.27
+                },
+                {
+                    "year": 1999,
+                    "value": 46.27
+                },
+                {
+                    "year": 2000,
+                    "value": 10.27
+                },
+                {
+                    "year": 2001,
+                    "value": 19.27
+                },
+                {
+                    "year": 2002,
+                    "value": 20.27
+                },
+                {
+                    "year": 2003,
+                    "value": -10.73
+                },
+                {
+                    "year": 2004,
+                    "value": -21.73
+                },
+                {
+                    "year": 2005,
+                    "value": 18.27
+                },
+                {
+                    "year": 2006,
+                    "value": -32.73
+                },
+                {
+                    "year": 2007,
+                    "value": -6.73
+                },
+                {
+                    "year": 2008,
+                    "value": 28.27
+                },
+                {
+                    "year": 2009,
+                    "value": -17.73
+                },
+                {
+                    "year": 2010,
+                    "value": -38.73
+                },
+                {
+                    "year": 2011,
+                    "value": 15.27
+                },
+                {
+                    "year": 2012,
+                    "value": -11.73
+                },
+                {
+                    "year": 2013,
+                    "value": -4.73
+                },
+                {
+                    "year": 2014,
+                    "value": 22.27
+                },
+                {
+                    "year": 2015,
+                    "value": -28.73
+                },
+                {
+                    "year": 2016,
+                    "value": -8.73
+                },
+                {
+                    "year": 2017,
+                    "value": 32.27
+                },
+                {
+                    "year": 2018,
+                    "value": 24.27
+                },
+                {
+                    "year": 2019,
+                    "value": 17.27
+                },
+                {
+                    "year": 2020,
+                    "value": -13.73
+                },
+                {
+                    "year": 2021,
+                    "value": 38.27
+                },
+                {
+                    "year": 2022,
+                    "value": -6.73
+                },
+                {
+                    "year": 2023,
+                    "value": -16.73
+                },
+                {
+                    "year": 2024,
+                    "value": 36.27
+                },
+                {
+                    "year": 2025,
+                    "value": -16.73
+                }
+            ],
+            "baseline_mean": 66.73,
+            "slope_per_year": 0.15789473684210525,
+            "intercept": -255.84210526315786,
+            "slope_per_decade": 1.58,
+            "pct_per_decade": 2.4,
+            "p_value": 0.577,
+            "mk_z": 0.558,
+            "confidence": "none",
+            "confidence_label": "Pas de tendance claire",
+            "recent_mean": 75,
+            "recent_from": 2016,
+            "recent_to": 2025,
+            "sentence": "Depuis 1981, la plus longue période sèche de l’année à Meknès s’allonge d’environ 1,6 jours par décennie. Cette évolution ne se distingue pas des variations naturelles d’une année à l’autre."
+        }
+    },
+    "caveat": "Une tendance décrit le passé : elle ne prouve pas une cause et ne prédit pas l’avenir.",
+    "source": "NASA POWER – T2M, PRECTOTCORR (mensuel); T2M_MAX, PRECTOTCORR (quotidien)",
+    "updated": "2026-11-15"
+}

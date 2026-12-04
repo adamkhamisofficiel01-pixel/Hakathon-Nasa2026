@@ -1,0 +1,57 @@
+import { defineConfig, loadEnv, type Plugin } from "vite";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+import tsconfigPaths from "vite-tsconfig-paths";
+import { tanstackRouter } from "@tanstack/router-plugin/vite";
+import { renameSync, existsSync } from "node:fs";
+import { resolve } from "node:path";
+
+/**
+ * TERRA SCOPE: React SPA living inside the Laravel project.
+ *
+ *   npm run build  ->  writes into ../public (Laravel's public folder):
+ *                      public/app.html (the SPA shell, served by Laravel for every page route)
+ *                      public/assets/* (hashed JS/CSS/images)
+ *                      public/data/*   (GeoJSON from frontend/public)
+ *   npm run dev    ->  Vite dev server on :8080 with hot reload; /api is proxied to `php artisan serve` (:8000),
+ *                      so no CORS and no VITE_API_URL are needed.
+ */
+const LARAVEL_PUBLIC = resolve(__dirname, "../public");
+
+/** Laravel keeps public/index.php: the SPA shell is renamed app.html so it never shadows it. */
+function renameShell(): Plugin {
+  return {
+    name: "terra-scope-rename-shell",
+    apply: "build",
+    closeBundle() {
+      const from = resolve(LARAVEL_PUBLIC, "index.html");
+      if (existsSync(from)) renameSync(from, resolve(LARAVEL_PUBLIC, "app.html"));
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, __dirname, "");
+  return {
+    plugins: [
+      tanstackRouter({ target: "react", autoCodeSplitting: true }),
+      react(),
+      tailwindcss(),
+      tsconfigPaths(),
+      renameShell(),
+    ],
+    build: {
+      outDir: LARAVEL_PUBLIC,
+      emptyOutDir: false, // never wipe Laravel's public folder (index.php, .htaccess…)
+      sourcemap: false,
+    },
+    server: {
+      host: true,
+      port: 8080,
+      strictPort: true,
+      proxy: {
+        "/api": { target: env["VITE_DEV_API_PROXY"] || "http://127.0.0.1:8000", changeOrigin: true },
+      },
+    },
+  };
+});
