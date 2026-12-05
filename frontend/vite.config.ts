@@ -18,12 +18,20 @@ import { resolve } from "node:path";
  */
 const LARAVEL_PUBLIC = resolve(__dirname, "../public");
 
+/**
+ * On Vercel the interface is deployed ALONE (Root Directory = frontend): Vercel sets VERCEL=1 during the build, and the
+ * output must stay inside the project, so it goes to frontend/dist with a normal index.html. Everywhere else the
+ * build goes into Laravel's public folder (single-folder setup).
+ */
+const STANDALONE = Boolean(process.env["VERCEL"]) || process.env["BUILD_STANDALONE"] === "1";
+
 /** Laravel keeps public/index.php: the SPA shell is renamed app.html so it never shadows it. */
 function renameShell(): Plugin {
   return {
     name: "terra-scope-rename-shell",
     apply: "build",
     closeBundle() {
+      if (STANDALONE) return;
       const from = resolve(LARAVEL_PUBLIC, "index.html");
       if (existsSync(from)) renameSync(from, resolve(LARAVEL_PUBLIC, "app.html"));
     },
@@ -38,11 +46,11 @@ export default defineConfig(({ mode }) => {
       react(),
       tailwindcss(),
       tsconfigPaths(),
-      renameShell(),
+      ...(STANDALONE ? [] : [renameShell()]),
     ],
     build: {
-      outDir: LARAVEL_PUBLIC,
-      emptyOutDir: false, // never wipe Laravel's public folder (index.php, .htaccess…)
+      outDir: STANDALONE ? resolve(__dirname, "dist") : LARAVEL_PUBLIC,
+      emptyOutDir: STANDALONE, // never wipe Laravel's public folder (index.php, .htaccess…); dist/ is safe to empty
       sourcemap: false,
     },
     server: {

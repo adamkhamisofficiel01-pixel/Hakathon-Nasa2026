@@ -1,0 +1,16 @@
+# Render blueprint: New + > Blueprint, pick this repository. Single service (Laravel + React).
+services:
+  - type: web
+    name: terra-scope
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: APP_KEY          # generate locally: php artisan key:generate --show
+        sync: false
+      - key: APP_URL          # e.g. https://terra-scope.onrender.com
+        sync: false
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
